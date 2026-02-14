@@ -1,0 +1,8 @@
+{
+  "name": "Flow Ultra & Nano Banana SaaS",
+  "description": "A high-end AI Video and Image generation platform featuring the Flow Ultra (Veo) and Nano Banana (Gemini) engines.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
